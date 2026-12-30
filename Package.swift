@@ -1,7 +1,7 @@
 // swift-tools-version:5.9
 import PackageDescription
 
-let bnbPackageVersion: Version = "1.18.7"
+let bnbPackageVersion: Version = "1.19.0"
 
 let package = Package(
     name: "BNBPoseEstimation",
@@ -36,8 +36,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "BNBPoseEstimation",
-            url: "https://d2cm7wtcqqw29.cloudfront.net/1.18.7/BNBPoseEstimation.zip",
-            checksum: "d163cd56d6f514194b454fa9c73cbd77bb6668cfdc322475c28969d48183d203"
+            url: "https://d2cm7wtcqqw29.cloudfront.net/1.19.0/BNBPoseEstimation.zip",
+            checksum: "49d7caa3b37a246f8941bfccbf075c84b072850c14d4e55a90bfb4a59ad41f5f"
         ),
         .target(
             name: "BNBPoseEstimation_BNBSdkCore",
